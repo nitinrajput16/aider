@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>HireFast — Jobs & Talent for Your Business</title>
+    <meta name="description" content="HireFast helps companies post jobs, discover vetted talent, and hire faster." />
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#">HireFast</a>
+        <nav class="nav">
+          <a href="#features">Features</a>
+          <a href="#jobs">Jobs</a>
+          <a href="#contact">Contact</a>
+          <a class="btn btn-outline" href="#post">Post a Job</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <h1>Find great talent or post jobs — faster.</h1>
+            <p class="lead">A simple, reliable job provider platform built for companies and recruiters. Post openings, search vetted candidates, and manage applicants in one place.</p>
+            <div class="hero-ctas">
+              <a class="btn" href="#post">Post a Job</a>
+              <a class="btn btn-ghost" href="#jobs">Browse Jobs</a>
+            </div>
+          </div>
+          <div class="hero-media">
+            <svg width="380" height="260" viewBox="0 0 380 260" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden>
+              <rect width="380" height="260" rx="14" fill="#F3F6FF"/>
+              <g transform="translate(24,24)" fill="#DDE9FF">
+                <rect x="0" y="0" width="120" height="16" rx="4"/>
+                <rect x="0" y="32" width="220" height="12" rx="4"/>
+                <rect x="0" y="56" width="180" height="12" rx="4"/>
+              </g>
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="container features">
+        <h2>Why companies choose HireFast</h2>
+        <div class="grid grid-3">
+          <div class="card">
+            <h3>Post Jobs Quickly</h3>
+            <p>Easy job posting and distribution to multiple channels with a single form.</p>
+          </div>
+          <div class="card">
+            <h3>Vetted Candidates</h3>
+            <p>Screened profiles and verified skill tags to speed up hiring decisions.</p>
+          </div>
+          <div class="card">
+            <h3>Applicant Tracking</h3>
+            <p>Built-in tools to review, message, and schedule interviews — all in one place.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="jobs" class="container jobs">
+        <h2>Featured Jobs</h2>
+        <div class="grid grid-3">
+          <article class="job">
+            <h4>Senior Frontend Engineer</h4>
+            <p class="muted">Remote · Full-time · Engineering</p>
+            <a class="small-link" href="#">View role</a>
+          </article>
+          <article class="job">
+            <h4>Product Designer</h4>
+            <p class="muted">Hybrid · Contract · Design</p>
+            <a class="small-link" href="#">View role</a>
+          </article>
+          <article class="job">
+            <h4>Sales Manager</h4>
+            <p class="muted">On-site · Full-time · Sales</p>
+            <a class="small-link" href="#">View role</a>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="container contact">
+        <h2>Get in touch</h2>
+        <p class="muted">Questions about pricing or posting jobs? Send us a message.</p>
+        <form id="contactForm" class="contact-form" novalidate>
+          <div class="form-row">
+            <input id="name" name="name" placeholder="Your name" required>
+            <input id="email" name="email" type="email" placeholder="Email address" required>
+          </div>
+          <textarea id="message" name="message" rows="5" placeholder="How can we help?" required></textarea>
+          <div class="form-row form-actions">
+            <button class="btn" type="submit">Send Message</button>
+            <span id="formStatus" role="status" aria-live="polite"></span>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <small>© 2026 HireFast — Built for modern hiring</small>
+        <nav class="footer-nav">
+          <a href="#">Terms</a>
+          <a href="#">Privacy</a>
+        </nav>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
